@@ -102,11 +102,8 @@ Even though Networking & Security are my core focus, I also build backend system
 # 📜 CERTIFICATIONS (In Progress & Future Goals)
 
 ```bash
-> certifications --roadmap
-[ ] CCNA (Cisco Certified Network Associate)
-[ ] CompTIA Security+
-[ ] CEH (Certified Ethical Hacker)
-[ ] Cisco CyberOps Associate
+> Certifications
+- [x] CCNA (Cisco Certified Network Associate) ✅
 ```
 
 (Currently building strong fundamentals and enterprise-level labs to achieve these certifications.)
