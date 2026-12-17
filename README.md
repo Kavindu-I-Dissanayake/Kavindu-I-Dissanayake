@@ -99,7 +99,7 @@ Even though Networking & Security are my core focus, I also build backend system
 
 ---
 
-# 📜 CERTIFICATIONS (In Progress & Future Goals)
+# 📜 CERTIFICATIONS 
 
 ```bash
 > Certifications
